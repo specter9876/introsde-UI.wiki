@@ -1,4 +1,4 @@
- INTROSDE-UI
+# INTROSDE-UI
 
 A minimalistic but complete Javafx user interface, consist into:
 * a login page (StartingPageController.java), the classic login page with username and password.
@@ -10,7 +10,8 @@ A minimalistic but complete Javafx user interface, consist into:
 * an Account page (HomePageController.java), used just to logout.
 
 
-USAGE (Mac)
+# USAGE (Mac)
+
 Download it and type into terminal:
 * **/Library/Java/JavaVirtualMachines/jdk1.8.0_65.jdk/Contents/Home/bin/javafxpackager -makeall -appclass application.Main -name "UserInterface" -width 800 -height 600**
 
