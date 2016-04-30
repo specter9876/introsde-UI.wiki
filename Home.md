@@ -2,7 +2,7 @@
 
 
 ## DESCRIPTION
-The virtual life coach system has the aim of help people (N user are allow to registrate) who want to achieved a better healthy life status. This is perform by providing:
+The virtual life coach system has the aim of help people (N users are allowed to registrate) who want to achieved a better healthy life status. This is perform by providing:
 * registration of health measures and activities
 * history of all measures and activities
 * feedback on measure addition
@@ -15,9 +15,9 @@ This features well be useful for beginner and expert user who wants to monitorin
 ## ARCHITECTURE
 
 As we can see in the Fig. 1 the virtual life coach project is composed into 3 main block:
--User Interface
--System Logic
--Data sources
+* User Interface
+* System Logic
+* Data sources
 
 
 
