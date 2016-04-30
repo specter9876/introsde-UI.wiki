@@ -10,6 +10,7 @@ Javafx user interface, consist into:
 * an Account page (HomePageController.java)
 
 
-USAGE
+USAGE (Mac)
 Download it and type into terminal:
 **-/Library/Java/JavaVirtualMachines/jdk1.8.0_65.jdk/Contents/Home/bin/javafxpackager -makeall -appclass application.Main -name "UserInterface" -width 800 -height 600**
+dist folder will be created launch dist.jar by double click or by terminal using **java -jar dist.jar**
