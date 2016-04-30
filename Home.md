@@ -1,5 +1,29 @@
 # INTROSDE-UI
 
+
+## DESCRIPTION
+The virtual life coach system has the aim of help people (N user are allow to registrate) who want to achieved a better healthy life status. This is perform by providing:
+* registration of health measures and activities
+* history of all measures and activities
+* feedback on measure addition
+* motivational quotes
+* set of goals to achieve
+* food suggestion for calories bound
+This features well be useful for beginner and expert user who wants to monitoring their own progress.
+
+
+## ARCHITECTURE
+
+As we can see in the Fig. 1 the virtual life coach project is composed into 3 main block:
+-User Interface
+-System Logic
+-Data sources
+
+
+
+
+## CODE
+
 A minimalistic but complete Javafx user interface, consist into:
 * a login page (StartingPageController.java), the classic login page with username and password.
 * a sign up page (RegisterController.java), used to create a new user.
@@ -10,7 +34,7 @@ A minimalistic but complete Javafx user interface, consist into:
 * an Account page (HomePageController.java), used just to logout.
 
 
-# USAGE (Mac)
+## USAGE (Mac)
 
 Download it and type into terminal:
 * **/Library/Java/JavaVirtualMachines/jdk1.8.0_65.jdk/Contents/Home/bin/javafxpackager -makeall -appclass application.Main -name "UserInterface" -width 800 -height 600**
