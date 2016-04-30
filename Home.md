@@ -19,6 +19,8 @@ As we can see in the Fig. 1 the virtual life coach project is composed into 3 ma
 * System Logic
 * Data sources
 
+![](https://www.dropbox.com/s/119tbedj36lgg36/Schermata%202016-04-30%20alle%2015.19.22.png?dl=0)
+
 
 
 
