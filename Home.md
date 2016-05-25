@@ -2,7 +2,7 @@
 
 
 ## DESCRIPTION
-The virtual life coach system has the aim of help people (N users are allowed to registrate) who want to achieved a better healthy life status. This is perform by providing:
+The virtual life coach system has the aim of help people (N users are allowed to register) who want to achieved a better healthy life status. This is perform by providing:
 * registration of health measures and activities
 * history of all measures and activities
 * feedback on measure addition
@@ -10,7 +10,7 @@ The virtual life coach system has the aim of help people (N users are allowed to
 * set of goals to achieve
 * food suggestion for calories bound
 
-This features well be useful for beginner and expert user who wants to monitoring their own progress.
+This features well be useful for beginner and expert user who wants to monitoring their own progress. (individual project)
 
 
 ## ARCHITECTURE
